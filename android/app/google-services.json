@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "804915547366",
+    "project_id": "craft-proof",
+    "storage_bucket": "craft-proof.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804915547366:android:edd070f1a8f00fabc03f27",
+        "android_client_info": {
+          "package_name": "com.snailtech.craftproof"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "804915547366-gtjbdsom467mak0oke12il9jteq2cgar.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5-I-yvskO7S90-yBYJSN9OS4A0HJp8Ic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "804915547366-gtjbdsom467mak0oke12il9jteq2cgar.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
